@@ -1,0 +1,15 @@
+#空のリストを用意
+items=[]
+
+#1つ目のリンゴを作ってリストに追加
+apple1={"x":50,"y":0,"speed":1.5,"alive":True}
+items.append(apple1)
+
+#2つ目のリンゴも追加
+apple2={"x":100,"y":-20,"speed":2,"alive":True}
+items.append(apple2)
+
+apple1["a"]=30
+apple2["a"]=30
+
+print(items[0]["a"])
